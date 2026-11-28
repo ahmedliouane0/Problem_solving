@@ -8,10 +8,12 @@ to use the template enter lc + enter
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ahmedliouane0/Problem_solving/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0088-merge-sorted-array](https://github.com/ahmedliouane0/Problem_solving/tree/master/0088-merge-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ahmedliouane0/Problem_solving/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0088-merge-sorted-array](https://github.com/ahmedliouane0/Problem_solving/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/ahmedliouane0/Problem_solving/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ahmedliouane0/Problem_solving/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ahmedliouane0/Problem_solving/tree/master/0345-reverse-vowels-of-a-string) |
@@ -37,4 +39,8 @@ to use the template enter lc + enter
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/ahmedliouane0/Problem_solving/tree/master/2000-reverse-prefix-of-word) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/ahmedliouane0/Problem_solving/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
